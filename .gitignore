@@ -1,4 +1,4 @@
-# Data files (too large for GitHub)
+# Raw and processed data (too large for GitHub)
 data/raw/
 data/cleaned/
 database/
@@ -6,13 +6,21 @@ database/
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
 .env
 venv/
 .venv/
+*.egg-info/
 
 # Jupyter
 .ipynb_checkpoints/
+*.ipynb
+
+# Logs
+reports/*.log
+reports/ingestion_*.log
 
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini

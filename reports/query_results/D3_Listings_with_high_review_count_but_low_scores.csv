@@ -1,0 +1,10 @@
+listing_id,neighbourhood_cleansed,room_type,number_of_reviews,rating,cleanliness,communication,price,occupancy_pct
+29224879,Huai Khwang,Entire Home/Apt,45,3.84,4.09,4.2,555.0,82.47
+10934702,Phra Nakhon,Private Room,36,3.69,4.17,4.06,1500.0,0.0
+4625756,Suanluang,Entire Home/Apt,31,3.97,4.32,4.58,1515.0,4.38
+45003380,Vadhana,Entire Home/Apt,29,3.86,3.62,4.14,764.0,1.92
+48090406,Vadhana,Entire Home/Apt,27,3.89,3.89,4.3,764.0,0.27
+11745937,Phra Nakhon,Private Room,26,3.65,4.27,4.27,4500.0,0.82
+39452927,Phaya Thai,Private Room,24,3.96,4.08,4.33,750.0,73.7
+740284723138127055,Phra Nakhon,Private Room,24,3.96,4.0,4.75,990.0,1.37
+1309681601195789398,Khlong Toei,Private Room,22,3.82,4.05,4.41,1158.0,0.0

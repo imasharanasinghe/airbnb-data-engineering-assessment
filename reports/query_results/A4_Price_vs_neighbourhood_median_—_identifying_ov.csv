@@ -1,0 +1,21 @@
+listing_id,neighbourhood_cleansed,room_type,listing_price,neighbourhood_median,pct_vs_median,price_position
+1424393895810465569,Nong Chok,Entire Home/Apt,44252.0,840.0,5168.1,Significantly Overpriced
+1268541493555431767,Saphan Sung,Entire Home/Apt,44000.0,1169.0,3663.9,Significantly Overpriced
+1129830561196887084,Huai Khwang,Entire Home/Apt,50000.0,1379.0,3525.82,Significantly Overpriced
+964769590128037412,Ratchathewi,Entire Home/Apt,50000.0,1379.0,3525.82,Significantly Overpriced
+975965225120562654,Ratchathewi,Entire Home/Apt,49000.0,1379.0,3453.3,Significantly Overpriced
+1411300846362119898,Phra Khanong,Entire Home/Apt,45000.0,1307.5,3341.68,Significantly Overpriced
+1117017891318699931,Yan Na Wa,Entire Home/Apt,46286.0,1379.0,3256.49,Significantly Overpriced
+1511015938123991414,Bang Na,Entire Home/Apt,32954.0,990.0,3228.69,Significantly Overpriced
+894648793209341414,Din Daeng,Private Room,45000.0,1379.0,3163.23,Significantly Overpriced
+1411267250758872090,Lat Krabang,Entire Home/Apt,45000.0,1379.0,3163.23,Significantly Overpriced
+895288725667331637,Suanluang,Private Room,36630.0,1127.0,3150.22,Significantly Overpriced
+6855235,Khlong Toei,Private Room,45000.0,1475.5,2949.81,Significantly Overpriced
+1043794703020680395,Bang Kapi,Entire Home/Apt,35000.0,1200.0,2816.67,Significantly Overpriced
+1013509264269749581,Vadhana,Private Room,48000.0,1646.0,2816.16,Significantly Overpriced
+1257584536888644117,Sathon,Entire Home/Apt,38380.0,1379.0,2683.18,Significantly Overpriced
+1322454542497788079,Vadhana,Entire Home/Apt,44666.0,1646.0,2613.61,Significantly Overpriced
+20470771,Vadhana,Entire Home/Apt,44474.0,1646.0,2601.94,Significantly Overpriced
+1255716404499757009,Khlong Toei,Entire Home/Apt,39000.0,1475.5,2543.17,Significantly Overpriced
+1094626235471295031,Suanluang,Entire Home/Apt,29610.0,1127.0,2527.33,Significantly Overpriced
+1338194603494273233,Khlong San,Entire Home/Apt,35948.0,1379.0,2506.82,Significantly Overpriced

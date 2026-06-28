@@ -1,0 +1,5 @@
+room_type,listing_count,avg_occupancy_pct,median_occupancy_pct,max_occupancy_pct
+Hotel Room,387,37.47,22.47,100.0
+Private Room,9224,32.7,15.48,100.0
+Entire Home/Apt,18845,31.11,23.84,100.0
+Shared Room,350,11.62,0.27,100.0
