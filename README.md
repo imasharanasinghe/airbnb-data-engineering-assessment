@@ -231,6 +231,13 @@ python notebooks/statistical_analysis.py
 ```
 Runs 5 hypothesis tests + regression. Output: `images/stat_*.png` + `reports/statistical_findings.md`
 
+### Step 9 — Interactive Dashboard
+```bash
+streamlit run dashboard/app.py
+```
+Opens at http://localhost:8501
+Features: 7 analytical pages, real-time filters, interactive Plotly charts
+
 ---
 
 ## 🏗️ Pipeline Architecture
@@ -345,6 +352,7 @@ notebooks/eda.py              notebooks/statistical_analysis.py
 | 03.3 | Data Enrichment & Joining | ✅ Complete | Master table: 28,806 × 43 cols |
 | 03.4 | Data Modeling | ✅ Complete | Star schema in DuckDB, 20 queries |
 | 03.5 | Pipeline Design | ✅ Complete | Modular, logged, documented |
+| 03.6 | Advanced Cloud-Native Topics | ✅ Complete | See docs/cloud_architecture.md |
 | 04 | Exploratory Data Analysis | ✅ Complete | 17 charts with business interpretation |
 | 05 | Statistical Analysis | ✅ Complete | 5 tests + regression + VIF + LOWESS |
 | 10 | AI Usage Disclosure | ✅ Complete | See appendix/ |
