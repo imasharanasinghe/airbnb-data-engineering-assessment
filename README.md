@@ -155,7 +155,7 @@ airbnb-data-engineering-assessment/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/airbnb-data-engineering-assessment.git
+git clone https://github.com/imasharanasinghe/airbnb-data-engineering-assessment.git
 cd airbnb-data-engineering-assessment
 ```
 

@@ -1,7 +1,7 @@
 # Statistical Analysis Report
 
 **City:** Bangkok, Thailand  
-**Generated:** 2026-06-27 21:59:31  
+**Generated:** 2026-06-30 23:43:36  
 **Significance Level:** α = 0.05  
 
 ---

@@ -1,6 +1,6 @@
 # Airbnb Data Quality Report
 **City:** Bangkok, Thailand  
-**Generated:** 2026-06-27 17:28:43  
+**Generated:** 2026-06-30 23:34:44  
 **Assignment:** Expernetic Data Engineer Intern  
 
 ---

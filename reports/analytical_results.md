@@ -1,6 +1,6 @@
 # Analytical Query Results
 
-**Generated:** 2026-06-27 21:44:37
+**Generated:** 2026-06-30 23:41:34
 **Database:** database\airbnb.duckdb
 
 ---
@@ -71,20 +71,12 @@
 ---
 
 ## D1. Review score distribution and rating inflation check
-**Error:** Binder Error: Referenced table "f" not found!
-Candidate tables: "sub"
-
-LINE 7:     ROUND(AVG(f.price), 2)             AS avg_price,
-                      ^
+**Error:** Missing optional dependency 'tabulate'.  Use pip or conda to install tabulate.
 
 ---
 
 ## D2. Relationship between review count and price
-**Error:** Binder Error: Referenced table "f" not found!
-Candidate tables: "sub"
-
-LINE 5:     ROUND(AVG(f.price), 2)             AS avg_price,
-                      ^
+**Error:** Missing optional dependency 'tabulate'.  Use pip or conda to install tabulate.
 
 ---
 
@@ -124,11 +116,7 @@ LINE 5:     ROUND(AVG(f.price), 2)             AS avg_price,
 ---
 
 ## G2. Investment opportunity score per neighbourhood
-**Error:** Binder Error: Referenced table "l" not found!
-Candidate tables: "sub"
-
-LINE 4:     l.neighbourhood_cleansed,
-            ^
+**Error:** Missing optional dependency 'tabulate'.  Use pip or conda to install tabulate.
 
 ---
 

@@ -1,0 +1,7 @@
+review_count_band,listing_count,avg_price,avg_rating,avg_occupancy_pct,avg_annual_revenue
+0 reviews,10090,2391.1,4.85,30.69,
+1–5 reviews,7178,2291.18,4.572,29.51,
+6–10 reviews,2549,1822.65,4.736,33.71,
+11–50 reviews,5765,2396.0,4.766,33.49,
+51–100 reviews,1820,2689.44,4.775,33.66,
+100+ reviews,1404,1820.21,4.788,31.83,

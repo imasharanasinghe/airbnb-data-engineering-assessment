@@ -3,7 +3,7 @@
 **Project:** Expernetic Airbnb Data Engineering Assessment  
 **Author:** Imasha  
 **City:** Bangkok, Thailand  
-**Updated:** 2026-06-27 17:46:21  
+**Updated:** 2026-06-30 23:38:05  
 
 ---
 
@@ -21,7 +21,7 @@ Use calendar available=False as occupancy proxy. This is the standard Inside Air
 **Trade-offs Accepted:**  
 Hosts may block dates without a booking (phantom unavailability). So occupancy_rate is an upper bound, not an exact figure. Documented as assumption in report.
 
-*Logged at: 2026-06-27 17:46*
+*Logged at: 2026-06-30 23:38*
 
 ---
 
@@ -36,6 +36,6 @@ Use neighbourhood_cleansed for granularity. Falls back to neighbourhood if not a
 **Trade-offs Accepted:**  
 More granular = more meaningful spatial insights. But small neighbourhoods may have too few listings for reliable averages.
 
-*Logged at: 2026-06-27 17:46*
+*Logged at: 2026-06-30 23:38*
 
 ---

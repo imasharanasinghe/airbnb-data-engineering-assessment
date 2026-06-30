@@ -323,8 +323,8 @@ SELECT
     COUNT(*)                            AS listing_count,
     ROUND(COUNT(*) * 100.0 /
           SUM(COUNT(*)) OVER (), 2)    AS pct_of_listings,
-    ROUND(AVG(f.price), 2)             AS avg_price,
-    ROUND(AVG(f.occupancy_rate)*100,2) AS avg_occupancy_pct
+    ROUND(AVG(sub.price), 2)            AS avg_price,
+    ROUND(AVG(sub.occupancy_rate)*100,2) AS avg_occupancy_pct
 FROM (
     SELECT
         f.*,
@@ -355,10 +355,10 @@ ORDER BY
 SELECT
     review_count_band,
     COUNT(*)                            AS listing_count,
-    ROUND(AVG(f.price), 2)             AS avg_price,
-    ROUND(AVG(f.review_scores_rating),3) AS avg_rating,
-    ROUND(AVG(f.occupancy_rate)*100,2) AS avg_occupancy_pct,
-    ROUND(AVG(f.estimated_annual_revenue),2) AS avg_annual_revenue
+    ROUND(AVG(sub.price), 2)             AS avg_price,
+    ROUND(AVG(sub.review_scores_rating),3) AS avg_rating,
+    ROUND(AVG(sub.occupancy_rate)*100,2) AS avg_occupancy_pct,
+    ROUND(AVG(sub.estimated_annual_revenue),2) AS avg_annual_revenue
 FROM (
     SELECT
         f.*,
@@ -552,7 +552,7 @@ WHERE f.price_flag = 'OK'
 -- Business use: Where should a new host list?
 -- Score = normalized (revenue × rating × occupancy)
 SELECT
-    l.neighbourhood_cleansed,
+    sub.neighbourhood_cleansed,
     listing_count,
     avg_price,
     avg_occupancy_pct,
